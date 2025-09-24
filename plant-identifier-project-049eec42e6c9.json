@@ -1,0 +1,42 @@
+
+{
+  "type": "service_account",
+  "project_id": "plant-identifier-project",
+  "private_key_id": "049eec42e6c94c0fd31383deb8be94841f47701b",
+  "private_key": "-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCtIZwtM6De0zWu
+PSOVaoQ/mkZjlD6ReiRka93Ax/rCuYv+3FMvl12ZLJgUyKE+eqXiUopOGdCBU2hq
+4Bn0LrkVl51mYa/WiyheywoGgca+kuU71MC7aY5h2QJsmZGFfwr+JXrUeyr7q40+
+1DVR3UbO8SIS7xUBYz6Y8xq9KyECX+6PRvZr8ho2WC3wxIM1N7NRhewjWsKgJrkX
+hHgZJjj7G+cBAREme8pN/5NfS7lywZa1KaUXDZCc2FZ1f9kP+tqN58YLBK4MUfuY
+lOMfa2E/7BU/fOuHCGC+U3Ix3axSxIU/pRdzZgnWyAeXqGZsOMN0fPB+fU28zos7
+ZIkgHQmbAgMBAAECggEAUm0Rf124pc11na5C/jR3oRZQk8E05qr5n4vRSCKNit6u
+vZhkzGAqsi3Oe/qm9emLh4xXh2Z349JzgIqQILaL7LFBwUgZ4LFg93yAGef4WKv0
+Ej+wwKk5HfGk21Jju2RoNeZfK8E2Dhq3ROXgOsj4GLcpy0zjOcVnvIblQJHDhe6f
+5FmM+czTbh0WIdayEGyWAbbUBf6WM3iRzfp/xGCo091UoZCloqY4MGai6WkBbXc5
+nbuVX5px2Z/2xlp1ephtIXtlwkKBWkWnIYAtNOao1m7SOsm/nITh8O4rLCSbWdgl
+TikczhTnCFSRVpxBJqbx6OyOp1ZW3bJQJYzxNozNsQKBgQDoT5gJvtQ0zHhXkZKb
+JuV3hHPOehXq+HIwvsqe154vdEwZ7+RKrPkjIZ/etb+vs0Y8cqxm9jWSriKStvPS
+E37h9zD7FqMT1Oyh5rQ33hN2IW71/ZsujRL39MgKh/suXBae9fNJ1tcNh68EoBrv
+ZyVVwCVyP2Iq/tes+l3SuusyUQKBgQC+ySZlI61DhsaA1YI0/aGuO+86NgY585Fs
+GwHptR2+QqIYu1RipS1Zh+x3uKPrVl2bC24CfZuhTOoIoPAzREr5gRo/pBurHrY/
+9Z0F+W8j1WQ4KoCpHVmMZbmQXV+Qp4UiE81rq4jaAuMgKHGfxgSDBol88VyytMPu
+LSltu/a2KwKBgB7XumrI0Cm2X9/Ybut0bZDBoBJwuQo6NAbuvb37CIBqY1QqOlgD
+wQv+AdiyrqFoHtIVs3f0BkbUIbjy20ov1m+vvuwHJF2UrloMZC7qqBDN/YphQkIa
+7sLG1+w2A44zIbm3E7bg9CpSslTd4NWaDyXkXdReP+1PalkH4H8C3AkRAoGBALTE
+A+QKVK1JcqU5JyCsO9fJI9aEv4uDEwNZ54sXNzJBEjLas46vsHNHDS82O+HMN+6i
+er5TYvUG2iwIyO3aRCt5PnSUOj79X3Lkdb3mY36RPl7VLoiNrX4QGC0Hu3dksgji
+uFzO72CZIbgjed0HktjOhdBjJBCSo531Hm7BjHV3AoGAErFj2DU8CTjSuK+X1Iyk
+P6z+Lve33ZEnBuX2zFbj1zodAkdcHyLWS5VgBqzY4CR+YT7Aj8Zyx/fnx5lWCba9
+6U6x2BGQ3QSJPVg90UYH7WAyvXe6HrtKdjMk9XUzfG6MKKwNfboIkTTTpPSPubfr
+VZtKOP+pC9gxTMMvo79TIas=
+-----END PRIVATE KEY-----
+",
+  "client_email": "vision-service-account@plant-identifier-project.iam.gserviceaccount.com",
+  "client_id": "117236377451533945715",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vision-service-account%40plant-identifier-project.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

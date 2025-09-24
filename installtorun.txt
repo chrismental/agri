@@ -1,0 +1,50 @@
+This document provides instructions on how to install and run the Smart Farming Assistant project on both Linux and Windows operating systems.
+
+**Prerequisites:**
+
+*   **Python 3.11 or higher:** You can download Python from the official website: https://www.python.org/downloads/
+
+**Installation and Execution:**
+
+**1. Clone the Repository (if applicable):**
+
+If you have a Git repository for this project, clone it to your local machine. If you just have the project files, you can skip this step.
+
+```bash
+git clone <repository_url>
+cd <repository_folder>
+```
+
+**2. Create and Activate a Virtual Environment:**
+
+It is highly recommended to use a virtual environment to manage project dependencies.
+
+*   **Linux/macOS:**
+    ```bash
+    python3 -m venv myvenv
+    source myvenv/bin/activate
+    ```
+
+*   **Windows:**
+    ```bash
+    python -m venv myvenv
+    .\myvenv\Scripts\activate
+    ```
+
+**3. Install Dependencies:**
+
+The required libraries are listed in the `pyproject.toml` file. You can install them using `pip`.
+
+```bash
+pip install "google-generativeai>=0.8.5" "numpy>=2.3.3" "openai>=1.108.2" "pandas>=2.3.2" "pillow>=11.3.0" "plotly>=6.3.0" "requests>=2.32.5" "streamlit>=1.49.1"
+```
+
+**4. Run the Application:**
+
+The main application is a Streamlit app. You can run it using the following command:
+
+```bash
+streamlit run app.py
+```
+
+This will start a local web server, and you can access the application in your web browser at the URL provided in the terminal (usually http://localhost:8501).
